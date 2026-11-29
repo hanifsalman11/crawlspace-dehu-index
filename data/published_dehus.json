@@ -818,5 +818,15 @@
     "aham_p": 90,
     "bar_sqft": 3860,
     "date": "2026-11-28"
+  },
+  {
+    "dehu_name": "2,800 Sq Ft Encapsulated Sealed Crawl Space (65% RH)",
+    "slug": "2800-sq-ft-encapsulated-sealed-crawl-space-65-rh-dehumidifier-vapor-barrier-calculator",
+    "title": "2,800 Sq Ft Encapsulated Sealed Crawl Space (65% RH) Pints/Day, Vapor Barrier & Encapsulation Calculator (2026)",
+    "description": "Calculate exact dehumidifier capacity (90 PPD AHAM / 64 PPD DOE / 189 PPD max), 20-Mil Reinforced Liner vapor barrier area (4,430 sq ft w/ wall & seam overlap), and 590 ft butyl tape for 2,800 Sq Ft Encapsulated Sealed Crawl Space (65% RH).",
+    "sqft": 2800,
+    "aham_p": 90,
+    "bar_sqft": 4430,
+    "date": "2026-11-29"
   }
 ]
