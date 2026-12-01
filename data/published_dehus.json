@@ -848,5 +848,25 @@
     "aham_p": 90,
     "bar_sqft": 4430,
     "date": "2026-11-30"
+  },
+  {
+    "dehu_name": "Aprilaire Dehumidifier E130",
+    "slug": "aprilaire-dehumidifier-e130-dehumidifier-vapor-barrier-calculator",
+    "title": "Aprilaire Dehumidifier E130 Pints/Day, Vapor Barrier & Encapsulation Calculator (2026)",
+    "description": "Calculate exact dehumidifier capacity (70 PPD AHAM / 50 PPD DOE / 147 PPD max), 20-Mil String-Reinforced vapor barrier area (2,990 sq ft w/ wall & seam overlap), and 420 ft butyl tape for Aprilaire Dehumidifier E130.",
+    "sqft": 1800,
+    "aham_p": 70,
+    "bar_sqft": 2990,
+    "date": "2026-12-01"
+  },
+  {
+    "dehu_name": "3,200 Sq Ft Encapsulated Sealed Crawl Space (65% RH)",
+    "slug": "3200-sq-ft-encapsulated-sealed-crawl-space-65-rh-dehumidifier-vapor-barrier-calculator",
+    "title": "3,200 Sq Ft Encapsulated Sealed Crawl Space (65% RH) Pints/Day, Vapor Barrier & Encapsulation Calculator (2026)",
+    "description": "Calculate exact dehumidifier capacity (120 PPD AHAM / 85 PPD DOE / 252 PPD max), 20-Mil Reinforced Liner vapor barrier area (5,000 sq ft w/ wall & seam overlap), and 650 ft butyl tape for 3,200 Sq Ft Encapsulated Sealed Crawl Space (65% RH).",
+    "sqft": 3200,
+    "aham_p": 120,
+    "bar_sqft": 5000,
+    "date": "2026-12-01"
   }
 ]
