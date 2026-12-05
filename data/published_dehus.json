@@ -918,5 +918,15 @@
     "aham_p": 120,
     "bar_sqft": 5570,
     "date": "2026-12-04"
+  },
+  {
+    "dehu_name": "3,600 Sq Ft Wet Musty Crawl Space / Basement (85% RH)",
+    "slug": "3600-sq-ft-wet-musty-crawl-space-basement-85-rh-dehumidifier-vapor-barrier-calculator",
+    "title": "3,600 Sq Ft Wet Musty Crawl Space / Basement (85% RH) Pints/Day, Vapor Barrier & Encapsulation Calculator (2026)",
+    "description": "Calculate exact dehumidifier capacity (120 PPD AHAM / 85 PPD DOE / 252 PPD max), 20-Mil Heavy Encapsulation vapor barrier area (5,570 sq ft w/ wall & seam overlap), and 710 ft butyl tape for 3,600 Sq Ft Wet Musty Crawl Space / Basement (85% RH).",
+    "sqft": 3600,
+    "aham_p": 120,
+    "bar_sqft": 5570,
+    "date": "2026-12-05"
   }
 ]
