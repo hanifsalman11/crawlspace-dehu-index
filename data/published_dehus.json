@@ -948,5 +948,15 @@
     "aham_p": 70,
     "bar_sqft": 2990,
     "date": "2026-12-20"
+  },
+  {
+    "dehu_name": "Aprilaire Dehumidifier Filter Replacement",
+    "slug": "aprilaire-dehumidifier-filter-replacement-dehumidifier-vapor-barrier-calculator",
+    "title": "Aprilaire Dehumidifier Filter Replacement Pints/Day, Vapor Barrier & Encapsulation Calculator (2026)",
+    "description": "Calculate exact dehumidifier capacity (70 PPD AHAM / 50 PPD DOE / 147 PPD max), 20-Mil String-Reinforced vapor barrier area (2,990 sq ft w/ wall & seam overlap), and 420 ft butyl tape for Aprilaire Dehumidifier Filter Replacement.",
+    "sqft": 1800,
+    "aham_p": 70,
+    "bar_sqft": 2990,
+    "date": "2026-12-29"
   }
 ]
